@@ -21,6 +21,8 @@ I'm a Computer Science student at Iqra University, Islamabad, and a freelance AI
 
 ## 02 / PROJECTS
 
+<a href="https://github.com/zahidkazim110/StayNest"><img src="assets/staynest.png" width="100%" alt="StayNest app screens"></a>
+
 **[StayNest](https://github.com/zahidkazim110/StayNest)** · Flutter, Dart<br>
 A hostel finder for students. Filter by city, budget and room type, send a booking request and track it. Owners get their own dashboard for listings, rooms and beds.
 

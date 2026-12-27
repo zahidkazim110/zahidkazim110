@@ -1,61 +1,74 @@
-# 🚀 **Zahid Kazim**  
-**AI Developer | Tech Innovator**  
+<a href="https://zahidkazim110.github.io/portfolio/"><img src="assets/header.svg" width="100%" alt="Zahid Kazim, AI Developer. Machine learning, AI agents and Flutter apps."></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-blue?style=flat&logo=linkedin)](https://linkedin.com/in/zahid-kulachi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20my%20Work-orange?style=flat&logo=google-chrome)](https://your-portfolio.com)
-[![GitHub Followers](https://img.shields.io/github/followers/Tanzeel0Hussain?label=Follow%20Me&style=social)](https://github.com/zahidkazim110)
+I'm a Computer Science student at Iqra University, Islamabad, and a freelance AI developer. I train machine learning models, build AI agents, and turn them into apps people can use on their phones.
 
----
+<a href="https://zahidkazim110.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6ee7b7?style=for-the-badge"></a>
+<a href="https://linkedin.com/in/zahid-kulachi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+<a href="mailto:zahidkazim8@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-17493a?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
-### **🛠️ Tech Stack & Tools**  
-**Languages & Frameworks**  
-![Python](https://img.shields.io/badge/Python-Expert-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Advanced-F7DF1E?logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-Pro-00599C?logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-Intermediate-ED8B00?logo=java&logoColor=white)  
+## Projects
 
-**Sportswear Development**  
-![3D Modeling](https://img.shields.io/badge/3D_Modeling-Blender-orange?logo=blender)
-![Fabric Analysis](https://img.shields.io/badge/Fabric_Analysis-TensorFlow-FF6F00?logo=tensorflow)
-![IoT](https://img.shields.io/badge/IoT_Sensors-Arduino-00979D?logo=arduino)  
+**[StayNest](https://github.com/zahidkazim110/StayNest)** · Flutter, Dart<br>
+A hostel finder for students. Filter by city, budget and room type, send a booking request and track it. Owners get their own dashboard for listings, rooms and beds.
 
-**Tools**  
-![Git](https://img.shields.io/badge/Git-Expert-F05032?logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-Designer-F24E1E?logo=figma)
-![Docker](https://img.shields.io/badge/Docker-Container-2496ED?logo=docker)  
+**[SmartBot AI Assistant](https://github.com/zahidkazim110/DecodeLabs-Internship)** · Python, Tkinter<br>
+A rule-based desktop chatbot with a calculator, date and time, and small talk. Built during my DecodeLabs AI internship.
 
+**[ML Prediction System](https://zahidkazim110.github.io/portfolio/#projects)** · scikit-learn, Flask, Flutter, Firebase<br>
+An ensemble model using voting and stacking, with 87% accuracy, served through an API to a mobile app.
 
-<div align="center">
+**Gesture and eye control** · Python, OpenCV, MediaPipe<br>
+Control a computer with hand gestures for mouse, scroll and volume, or with eye tracking and blink to click.
 
-  <h2>💻 Tech Stack</h2>
+## Skills
 
-  <!-- Snake Animation -->
-  <a href="https://github.com/PriFlores/PriFlores/blob/main/github-contribution-grid-snake.svg" target="_blank" rel="noopener noreferrer">
-      <img src="https://github.com/PriFlores/PriFlores/raw/main/github-contribution-grid-snake.svg" alt="Snake gif" style="max-width: 100%;">
-  </a>
+**AI and machine learning**
 
-</div>
+<img alt="Machine Learning" src="https://img.shields.io/badge/Machine%20Learning-0b1f19?style=for-the-badge">
+<img alt="Deep Learning" src="https://img.shields.io/badge/Deep%20Learning-0b1f19?style=for-the-badge">
+<img alt="AI Agents" src="https://img.shields.io/badge/AI%20Agents-0b1f19?style=for-the-badge">
+<img alt="MCP" src="https://img.shields.io/badge/MCP-0b1f19?style=for-the-badge">
+<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-0b1f19?style=for-the-badge&logo=tensorflow&logoColor=6ee7b7">
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-0b1f19?style=for-the-badge&logo=pytorch&logoColor=6ee7b7">
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-0b1f19?style=for-the-badge&logo=scikitlearn&logoColor=6ee7b7">
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-0b1f19?style=for-the-badge&logo=langchain&logoColor=6ee7b7">
 
- 
+**Computer vision**
 
----
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-0b1f19?style=for-the-badge&logo=opencv&logoColor=6ee7b7">
+<img alt="MediaPipe" src="https://img.shields.io/badge/MediaPipe-0b1f19?style=for-the-badge&logo=mediapipe&logoColor=6ee7b7">
 
+**Apps and backend**
 
-### **🏆 Achievements**  
-- **Winner** of *Tech Innovators 2024* for Smart Sportswear.  
-- **10K+ Downloads** of FabricAI on Google Play.  
-- Contributed to **Open-Source** projects like [Polling System].  
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-0b1f19?style=for-the-badge&logo=flutter&logoColor=6ee7b7">
+<img alt="Firebase" src="https://img.shields.io/badge/Firebase-0b1f19?style=for-the-badge&logo=firebase&logoColor=6ee7b7">
+<img alt="Flask" src="https://img.shields.io/badge/Flask-0b1f19?style=for-the-badge&logo=flask&logoColor=6ee7b7">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0b1f19?style=for-the-badge&logo=fastapi&logoColor=6ee7b7">
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-0b1f19?style=for-the-badge&logo=nextdotjs&logoColor=6ee7b7">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0b1f19?style=for-the-badge&logo=postgresql&logoColor=6ee7b7">
 
----
+**Languages and tools**
 
-### **📫 Let's Collaborate!**  
-- 📧 **Email**: [zahidkazim8@gmail.com](mailto:your.email@example.com)
-  
+<img alt="Python" src="https://img.shields.io/badge/Python-0b1f19?style=for-the-badge&logo=python&logoColor=6ee7b7">
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-0b1f19?style=for-the-badge&logo=cplusplus&logoColor=6ee7b7">
+<img alt="Dart" src="https://img.shields.io/badge/Dart-0b1f19?style=for-the-badge&logo=dart&logoColor=6ee7b7">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0b1f19?style=for-the-badge&logo=javascript&logoColor=6ee7b7">
+<img alt="HTML / CSS" src="https://img.shields.io/badge/HTML%20/%20CSS-0b1f19?style=for-the-badge&logo=html5&logoColor=6ee7b7">
+<img alt="Git" src="https://img.shields.io/badge/Git-0b1f19?style=for-the-badge&logo=git&logoColor=6ee7b7">
+<img alt="Video Editing" src="https://img.shields.io/badge/Video%20Editing-0b1f19?style=for-the-badge">
 
+## Experience
 
----
+- **AI Intern**, DecodeLabs
+- **AI/ML Engineering Intern**, DevelopersHub Corporation
+- **AI Developer**, freelance since 2024
+- **Video Editor**, Techtonics
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=your-username&label=Profile+Views&color=blue&style=flat" alt="Profile Views" />  
-  <img src="https://img.shields.io/badge/Open_for_Opportunities-Yes-green?style=flat" alt="Hiring Status" />
-</div>
+## Education
+
+- **BS Computer Science**, Iqra University, Islamabad (2023 to present)
+- **AI Engineer, Agentic Track**: Complete Agent & MCP Course, Udemy (2026)
+
+## Contact
+
+Open to freelance projects, internships and AI/ML roles. Write to me at [zahidkazim8@gmail.com](mailto:zahidkazim8@gmail.com).

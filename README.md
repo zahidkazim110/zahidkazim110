@@ -24,6 +24,7 @@ Control a computer with hand gestures for mouse, scroll and volume, or with eye 
 
 **AI and machine learning**
 
+<p>
 <img alt="Machine Learning" src="https://img.shields.io/badge/Machine%20Learning-0b1f19?style=for-the-badge">
 <img alt="Deep Learning" src="https://img.shields.io/badge/Deep%20Learning-0b1f19?style=for-the-badge">
 <img alt="AI Agents" src="https://img.shields.io/badge/AI%20Agents-0b1f19?style=for-the-badge">
@@ -32,23 +33,29 @@ Control a computer with hand gestures for mouse, scroll and volume, or with eye 
 <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-0b1f19?style=for-the-badge&logo=pytorch&logoColor=6ee7b7">
 <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-0b1f19?style=for-the-badge&logo=scikitlearn&logoColor=6ee7b7">
 <img alt="LangChain" src="https://img.shields.io/badge/LangChain-0b1f19?style=for-the-badge&logo=langchain&logoColor=6ee7b7">
+</p>
 
 **Computer vision**
 
+<p>
 <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-0b1f19?style=for-the-badge&logo=opencv&logoColor=6ee7b7">
 <img alt="MediaPipe" src="https://img.shields.io/badge/MediaPipe-0b1f19?style=for-the-badge&logo=mediapipe&logoColor=6ee7b7">
+</p>
 
 **Apps and backend**
 
+<p>
 <img alt="Flutter" src="https://img.shields.io/badge/Flutter-0b1f19?style=for-the-badge&logo=flutter&logoColor=6ee7b7">
 <img alt="Firebase" src="https://img.shields.io/badge/Firebase-0b1f19?style=for-the-badge&logo=firebase&logoColor=6ee7b7">
 <img alt="Flask" src="https://img.shields.io/badge/Flask-0b1f19?style=for-the-badge&logo=flask&logoColor=6ee7b7">
 <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0b1f19?style=for-the-badge&logo=fastapi&logoColor=6ee7b7">
 <img alt="Next.js" src="https://img.shields.io/badge/Next.js-0b1f19?style=for-the-badge&logo=nextdotjs&logoColor=6ee7b7">
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0b1f19?style=for-the-badge&logo=postgresql&logoColor=6ee7b7">
+</p>
 
 **Languages and tools**
 
+<p>
 <img alt="Python" src="https://img.shields.io/badge/Python-0b1f19?style=for-the-badge&logo=python&logoColor=6ee7b7">
 <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-0b1f19?style=for-the-badge&logo=cplusplus&logoColor=6ee7b7">
 <img alt="Dart" src="https://img.shields.io/badge/Dart-0b1f19?style=for-the-badge&logo=dart&logoColor=6ee7b7">
@@ -56,6 +63,7 @@ Control a computer with hand gestures for mouse, scroll and volume, or with eye 
 <img alt="HTML / CSS" src="https://img.shields.io/badge/HTML%20/%20CSS-0b1f19?style=for-the-badge&logo=html5&logoColor=6ee7b7">
 <img alt="Git" src="https://img.shields.io/badge/Git-0b1f19?style=for-the-badge&logo=git&logoColor=6ee7b7">
 <img alt="Video Editing" src="https://img.shields.io/badge/Video%20Editing-0b1f19?style=for-the-badge">
+</p>
 
 ## Experience
 

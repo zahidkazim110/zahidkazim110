@@ -6,7 +6,20 @@ I'm a Computer Science student at Iqra University, Islamabad, and a freelance AI
 <a href="https://linkedin.com/in/zahid-kulachi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
 <a href="mailto:zahidkazim8@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-17493a?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
-## Projects
+## 01 / FOCUS
+
+<table>
+<tr>
+<td width="50%" valign="top"><h3>Machine Learning</h3>Model training · Deep learning<br>Ensembles · Model deployment</td>
+<td width="50%" valign="top"><h3>AI Agents</h3>Tool use · MCP<br>LangChain · Automation</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>Computer Vision</h3>Hand gestures · Eye tracking<br>OpenCV · MediaPipe</td>
+<td width="50%" valign="top"><h3>Mobile Apps</h3>Flutter interfaces · Firebase<br>APIs with Flask and FastAPI</td>
+</tr>
+</table>
+
+## 02 / PROJECTS
 
 **[StayNest](https://github.com/zahidkazim110/StayNest)** · Flutter, Dart<br>
 A hostel finder for students. Filter by city, budget and room type, send a booking request and track it. Owners get their own dashboard for listings, rooms and beds.
@@ -14,69 +27,42 @@ A hostel finder for students. Filter by city, budget and room type, send a booki
 **[SmartBot AI Assistant](https://github.com/zahidkazim110/DecodeLabs-Internship)** · Python, Tkinter<br>
 A rule-based desktop chatbot with a calculator, date and time, and small talk. Built during my DecodeLabs AI internship.
 
-**[ML Prediction System](https://zahidkazim110.github.io/portfolio/#projects)** · scikit-learn, Flask, Flutter, Firebase<br>
+**[ML Prediction System](https://zahidkazim110.github.io/portfolio/projects/ml-prediction.html)** · scikit-learn, Flask, Flutter, Firebase<br>
 An ensemble model using voting and stacking, with 87% accuracy, served through an API to a mobile app.
 
-**Gesture and eye control** · Python, OpenCV, MediaPipe<br>
+**[Gesture and eye control](https://zahidkazim110.github.io/portfolio/projects/gesture-control.html)** · Python, OpenCV, MediaPipe<br>
 Control a computer with hand gestures for mouse, scroll and volume, or with eye tracking and blink to click.
 
-## Skills
+## 03 / TOOLKIT
 
-**AI and machine learning**
+AI & MACHINE LEARNING
 
-<p>
-<img alt="Machine Learning" src="https://img.shields.io/badge/Machine%20Learning-0b1f19?style=for-the-badge">
-<img alt="Deep Learning" src="https://img.shields.io/badge/Deep%20Learning-0b1f19?style=for-the-badge">
-<img alt="AI Agents" src="https://img.shields.io/badge/AI%20Agents-0b1f19?style=for-the-badge">
-<img alt="MCP" src="https://img.shields.io/badge/MCP-0b1f19?style=for-the-badge">
-<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-0b1f19?style=for-the-badge&logo=tensorflow&logoColor=6ee7b7">
-<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-0b1f19?style=for-the-badge&logo=pytorch&logoColor=6ee7b7">
-<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-0b1f19?style=for-the-badge&logo=scikitlearn&logoColor=6ee7b7">
-<img alt="LangChain" src="https://img.shields.io/badge/LangChain-0b1f19?style=for-the-badge&logo=langchain&logoColor=6ee7b7">
-</p>
+<img alt="TensorFlow, PyTorch, scikit-learn, OpenCV" src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&perline=6">
 
-**Computer vision**
+LANGUAGES
 
-<p>
-<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-0b1f19?style=for-the-badge&logo=opencv&logoColor=6ee7b7">
-<img alt="MediaPipe" src="https://img.shields.io/badge/MediaPipe-0b1f19?style=for-the-badge&logo=mediapipe&logoColor=6ee7b7">
-</p>
+<img alt="Python, C++, Dart, JavaScript, HTML, CSS" src="https://skillicons.dev/icons?i=py,cpp,dart,js,html,css&perline=6">
 
-**Apps and backend**
+APPS & DATA
 
-<p>
-<img alt="Flutter" src="https://img.shields.io/badge/Flutter-0b1f19?style=for-the-badge&logo=flutter&logoColor=6ee7b7">
-<img alt="Firebase" src="https://img.shields.io/badge/Firebase-0b1f19?style=for-the-badge&logo=firebase&logoColor=6ee7b7">
-<img alt="Flask" src="https://img.shields.io/badge/Flask-0b1f19?style=for-the-badge&logo=flask&logoColor=6ee7b7">
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0b1f19?style=for-the-badge&logo=fastapi&logoColor=6ee7b7">
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-0b1f19?style=for-the-badge&logo=nextdotjs&logoColor=6ee7b7">
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0b1f19?style=for-the-badge&logo=postgresql&logoColor=6ee7b7">
-</p>
+<img alt="Flutter, Firebase, Flask, FastAPI, Next.js, PostgreSQL" src="https://skillicons.dev/icons?i=flutter,firebase,flask,fastapi,nextjs,postgres&perline=6">
 
-**Languages and tools**
+TOOLS
 
-<p>
-<img alt="Python" src="https://img.shields.io/badge/Python-0b1f19?style=for-the-badge&logo=python&logoColor=6ee7b7">
-<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-0b1f19?style=for-the-badge&logo=cplusplus&logoColor=6ee7b7">
-<img alt="Dart" src="https://img.shields.io/badge/Dart-0b1f19?style=for-the-badge&logo=dart&logoColor=6ee7b7">
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0b1f19?style=for-the-badge&logo=javascript&logoColor=6ee7b7">
-<img alt="HTML / CSS" src="https://img.shields.io/badge/HTML%20/%20CSS-0b1f19?style=for-the-badge&logo=html5&logoColor=6ee7b7">
-<img alt="Git" src="https://img.shields.io/badge/Git-0b1f19?style=for-the-badge&logo=git&logoColor=6ee7b7">
-<img alt="Video Editing" src="https://img.shields.io/badge/Video%20Editing-0b1f19?style=for-the-badge">
-</p>
+<img alt="Git, GitHub" src="https://skillicons.dev/icons?i=git,github&perline=6">
 
-## Experience
+## 04 / EXPERIENCE
 
 - **AI Intern**, DecodeLabs
 - **AI/ML Engineering Intern**, DevelopersHub Corporation
 - **AI Developer**, freelance since 2024
 - **Video Editor**, Techtonics
 
-## Education
+## 05 / EDUCATION
 
 - **BS Computer Science**, Iqra University, Islamabad (2023 to present)
 - **AI Engineer, Agentic Track**: Complete Agent & MCP Course, Udemy (2026)
 
-## Contact
+## 06 / CONTACT
 
 Open to freelance projects, internships and AI/ML roles. Write to me at [zahidkazim8@gmail.com](mailto:zahidkazim8@gmail.com).

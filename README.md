@@ -68,3 +68,8 @@ TOOLS
 ## 06 / CONTACT
 
 Open to freelance projects, internships and AI/ML roles. Write to me at [zahidkazim8@gmail.com](mailto:zahidkazim8@gmail.com).
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zahidkazim110/zahidkazim110/output/snake-dark.svg">
+<img src="https://raw.githubusercontent.com/zahidkazim110/zahidkazim110/output/snake.svg" width="100%" alt="A snake moving through my GitHub contribution graph">
+</picture>
